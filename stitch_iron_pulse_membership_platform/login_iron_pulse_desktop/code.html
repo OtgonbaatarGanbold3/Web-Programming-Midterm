@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#565400",
+                    "on-tertiary": "#665800",
+                    "on-surface-variant": "#adaaaa",
+                    "surface-tint": "#f3ffca",
+                    "tertiary-fixed-dim": "#edd13a",
+                    "surface": "#0e0e0e",
+                    "error-dim": "#d53d18",
+                    "tertiary-dim": "#edd13a",
+                    "on-secondary-fixed": "#434100",
+                    "primary-fixed-dim": "#beee00",
+                    "on-primary-container": "#4a5e00",
+                    "on-secondary-container": "#fffca4",
+                    "on-tertiary-container": "#5d5000",
+                    "primary-dim": "#beee00",
+                    "primary-container": "#cafd00",
+                    "surface-container": "#1a1a1a",
+                    "secondary": "#ece856",
+                    "primary": "#f3ffca",
+                    "on-tertiary-fixed-variant": "#685900",
+                    "inverse-surface": "#fcf9f8",
+                    "inverse-on-surface": "#565555",
+                    "tertiary-fixed": "#fce047",
+                    "surface-container-highest": "#262626",
+                    "surface-dim": "#0e0e0e",
+                    "secondary-fixed-dim": "#ddda49",
+                    "on-error": "#450900",
+                    "outline-variant": "#484847",
+                    "on-tertiary-fixed": "#483d00",
+                    "surface-variant": "#262626",
+                    "tertiary": "#ffeea5",
+                    "surface-container-high": "#20201f",
+                    "on-secondary-fixed-variant": "#605e00",
+                    "error-container": "#b92902",
+                    "background": "#0e0e0e",
+                    "on-error-container": "#ffd2c8",
+                    "on-primary-fixed-variant": "#526900",
+                    "primary-fixed": "#cafd00",
+                    "outline": "#767575",
+                    "secondary-fixed": "#ece856",
+                    "surface-bright": "#2c2c2c",
+                    "on-background": "#ffffff",
+                    "tertiary-container": "#fce047",
+                    "surface-container-low": "#131313",
+                    "secondary-dim": "#ddda49",
+                    "error": "#ff7351",
+                    "surface-container-lowest": "#000000",
+                    "on-primary": "#516700",
+                    "secondary-container": "#636100",
+                    "inverse-primary": "#516700",
+                    "on-primary-fixed": "#3a4a00",
+                    "on-surface": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .industrial-grid {
+            background-image: radial-gradient(circle at 2px 2px, rgba(202, 253, 0, 0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-black/60 backdrop-blur-2xl bg-[#131313] transition-colors duration-300 shadow-[0_20px_40px_rgba(0,0,0,0.6)]">
+<div class="flex justify-between items-center h-20 px-8 max-w-full mx-auto">
+<div class="text-2xl font-black italic text-[#CCFF00] tracking-tighter font-['Space_Grotesk']">
+                IRON PULSE
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-['Space_Grotesk'] font-bold tracking-tighter uppercase">
+<a class="text-[#adaaaa] hover:text-white transition-colors hover:text-[#CCFF00] hover:scale-105 transition-all" href="#">Training</a>
+<a class="text-[#adaaaa] hover:text-white transition-colors hover:text-[#CCFF00] hover:scale-105 transition-all" href="#">Facility</a>
+<a class="text-[#adaaaa] hover:text-white transition-colors hover:text-[#CCFF00] hover:scale-105 transition-all" href="#">Memberships</a>
+<a class="text-[#adaaaa] hover:text-white transition-colors hover:text-[#CCFF00] hover:scale-105 transition-all" href="#">Coaching</a>
+</div>
+<div class="flex items-center">
+<button class="bg-primary-container text-on-primary-container px-6 py-2 font-headline font-bold uppercase tracking-wider hover:scale-105 transition-all active:scale-95 duration-100">
+                    Join Now
+                </button>
+</div>
+</div>
+</nav>
+<main class="min-h-screen relative flex items-center justify-center pt-20 overflow-hidden">
+<!-- Background Textures -->
+<div class="absolute inset-0 z-0 overflow-hidden">
+<div class="absolute inset-0 industrial-grid"></div>
+<div class="absolute top-0 right-0 w-full h-full bg-gradient-to-br from-transparent via-[#131313] to-black"></div>
+<div class="absolute -left-20 top-1/4 opacity-10">
+<h2 class="font-headline font-black text-[20vw] leading-none select-none text-white whitespace-nowrap">PULSE</h2>
+</div>
+</div>
+<!-- Login Container -->
+<div class="relative z-10 w-full max-w-6xl grid grid-cols-1 md:grid-cols-12 gap-0 shadow-[0_0_100px_rgba(0,0,0,0.8)] mx-4 md:mx-auto">
+<!-- Visual Side -->
+<div class="hidden md:flex md:col-span-7 bg-surface-container-lowest relative overflow-hidden group">
+<img alt="Gym focus" class="absolute inset-0 w-full h-full object-cover opacity-60 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Close-up of a weightlifter's chalked hands gripping a heavy barbell in a gritty, industrial gym with dramatic low-key lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzKXG1DMga-mF3sVUHi6fEtHFK3Wm7ZRzJFfSD8WMXhGT7NviecAJXhQlQhy51mX93qGZn9Lfcdc48diB-tzyywfXbdhr3aJ6vWtT2Nb6Tdo5j4Vt8hcCn_srp34Xs69hGU5072HRcX9B6h_lLXVQHAx57qMrwtYwmDuvsKppOLxfsEGW5g9loTfNOHO_eWnJWcChgBxT-1lecTfAH2Es0D-kNVE6Kfs1oWZv1dwpNX2h5cHa0jr8zMq0VYJPrtUkneE-b8vHtcdA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+<div class="relative p-12 self-end">
+<div class="bg-primary-container h-1 w-20 mb-6"></div>
+<h2 class="font-headline text-5xl font-black italic tracking-tighter text-white mb-4 leading-none">STRONGER <br/> EVERY PULSE</h2>
+<p class="font-body text-on-surface-variant max-w-sm tracking-wide">Enter the high-performance engine of elite strength training. Your evolution starts behind these doors.</p>
+</div>
+</div>
+<!-- Form Side -->
+<div class="md:col-span-5 bg-surface-container-low p-8 md:p-16 border-l border-white/5 relative">
+<div class="mb-12">
+<span class="text-primary-container font-headline font-bold tracking-[0.3em] text-xs uppercase mb-2 block">Identity Verified</span>
+<h1 class="font-headline text-4xl md:text-5xl font-black italic tracking-tighter text-white leading-[0.9]">ENTER THE<br/>CRUCIBLE</h1>
+</div>
+<form class="space-y-6">
+<div class="space-y-2 group">
+<label class="font-label text-xs font-bold uppercase tracking-widest text-on-surface-variant group-focus-within:text-primary-container transition-colors">Neural Signature (Email)</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-0 border-b-2 border-white/10 p-4 text-white placeholder:text-white/20 font-headline focus:ring-0 focus:border-primary-container focus:shadow-[0_4px_12px_rgba(202,253,0,0.1)] transition-all outline-none" placeholder="ACCESS_ID@IRONPULSE.COM" type="email"/>
+</div>
+</div>
+<div class="space-y-2 group">
+<label class="font-label text-xs font-bold uppercase tracking-widest text-on-surface-variant group-focus-within:text-primary-container transition-colors">Access Code (Password)</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-0 border-b-2 border-white/10 p-4 text-white placeholder:text-white/20 font-headline focus:ring-0 focus:border-primary-container focus:shadow-[0_4px_12px_rgba(202,253,0,0.1)] transition-all outline-none" placeholder="••••••••••••" type="password"/>
+</div>
+</div>
+<div class="flex items-center justify-between py-2">
+<label class="flex items-center space-x-3 cursor-pointer group">
+<input class="w-5 h-5 rounded-none border-2 border-white/20 bg-transparent text-primary-container focus:ring-0 focus:ring-offset-0 checked:bg-primary-container transition-all" type="checkbox"/>
+<span class="font-label text-[10px] md:text-xs font-bold uppercase tracking-widest text-on-surface-variant group-hover:text-white transition-colors">Remember Session</span>
+</label>
+<a class="font-label text-[10px] md:text-xs font-bold uppercase tracking-widest text-on-surface-variant hover:text-primary-container transition-colors underline underline-offset-4 decoration-white/10" href="#">Recover Access</a>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container font-headline font-black text-xl italic py-5 hover:bg-white transition-all transform hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(202,253,0,0.3)] active:scale-95">
+                        LOGIN_COMMAND
+                    </button>
+</form>
+<div class="mt-12 pt-8 border-t border-white/5 flex flex-col gap-4">
+<p class="font-label text-[10px] tracking-widest text-on-surface-variant text-center uppercase">Not a member of the elite?</p>
+<button class="w-full border-2 border-white/10 text-white font-headline font-bold py-4 hover:border-primary-container hover:text-primary-container transition-all uppercase tracking-widest text-sm">
+                        Apply for Membership
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0e0e0e] w-full py-12 px-8 border-t border-white/5 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 w-full max-w-7xl mx-auto">
+<div class="font-['Space_Grotesk'] text-xl font-black text-white italic">
+                IRON PULSE
+            </div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-['Manrope'] text-xs tracking-widest uppercase text-[#adaaaa] hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="font-['Manrope'] text-xs tracking-widest uppercase text-[#adaaaa] hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="font-['Manrope'] text-xs tracking-widest uppercase text-[#adaaaa] hover:text-white transition-colors" href="#">Safety Protocols</a>
+<a class="font-['Manrope'] text-xs tracking-widest uppercase text-[#adaaaa] hover:text-white transition-colors" href="#">Contact</a>
+</div>
+<div class="font-['Manrope'] text-[10px] tracking-widest uppercase text-[#adaaaa]">
+                © 2024 IRON PULSE PERFORMANCE. ALL RIGHTS RESERVED.
+            </div>
+</div>
+</footer>
+</body></html>
